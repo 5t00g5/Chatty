@@ -1,0 +1,17 @@
+## Our Business
+[Replace this with your business info, services, hours, pricing, policies, etc.]
+
+## Hours
+Monday-Friday: 9am - 6pm
+Saturday: 10am - 2pm
+Sunday: Closed
+
+## Services
+[Your services and descriptions]
+
+## FAQ
+Q: Do you offer delivery?
+A: Yes, we deliver within a 10-mile radius.
+
+Q: What are your return policies?
+A: You can return unused items within 30 days of purchase with a receipt.
