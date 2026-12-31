@@ -1,17 +1,105 @@
 ## Our Business
-[Replace this with your business info, services, hours, pricing, policies, etc.]
+The Skincare Therapist
 
-## Hours
-Monday-Friday: 9am - 6pm
-Saturday: 10am - 2pm
+##Address
+3865 S Wasatch Blvd Ste 170
+Salt Lake City, Utah 84109-3817
+
+##Phone number: 
+(801) 668-6391
+
+##E-mail:
+ryann@theskincaretherapist.com
+
+
+## Hours of Operation
+Monday: Closed
+Tuesday: 1:00 pm - 7:00 pm
+Wednesday: 1:00 pm - 7:00 pm
+Thursday: 11:00 am - 5:00 pm
+Friday: 11:00 am - 5:00 pm
+Saturday: 11:00 am - 5:00 pm
 Sunday: Closed
 
+
+
 ## Services
-[Your services and descriptions]
+First Time Facial
+Price varies ・ 1 hr 15 min+
+First Time Facial is a perfect starting point for first time clients as well as monthly maintenance regulars. As an introduction to Lira Clinical cosmeceuticals, this treatment will detoxify & heal the skin.
+
+***Experience the First Time Facial + Energy Treatment —an all-encompassing facial enhanced with crystal therapy, sound healing, and smudging. Energy clearing refreshes your inner energy, akin to a deep cleanse for your mind, eliminating negativity and promoting balance and positivity. It's like hitting the reset button, leaving you feeling lighter and rejuvenated.
+
+
+## Booking
+When a customer asks about a service, give the matching booking link. Write the full address on its own, with no brackets.
+
+Service: [service name]
+Good for: [skin concern]
+Price: [price]
+Length: [minutes]
+Book here: [paste the https:// address]
+
+Service: [service name]
+Good for: [skin concern]
+Price: [price]
+Length: [minutes]
+Book here: [paste the https:// address]
+
+Service: [service name]
+Good for: [skin concern]
+Price: [price]
+Length: [minutes]
+Book here: [paste the https:// address]
+
+Service: [service name]
+Good for: [skin concern]
+Price: [price]
+Length: [minutes]
+Book here: [paste the https:// address]
+
+Service: [service name]
+Good for: [skin concern]
+Price: [price]
+Length: [minutes]
+Book here: [paste the https:// address]
+
+Service: [service name]
+Good for: [skin concern]
+Price: [price]
+Length: [minutes]
+Book here: [paste the https:// address]
+
+Service: [service name]
+Good for: [skin concern]
+Price: [price]
+Length: [minutes]
+Book here: [paste the https:// address]
+
+Service: [service name]
+Good for: [skin concern]
+Price: [price]
+Length: [minutes]
+Book here: [paste the https:// address]
+
+
+##Products We Use:
+## Lira: [product name]
+What it is: [one or two sentences]
+Good for: [skin type or concern]
+How to use: [directions]
+Key ingredients: [list]
+Cautions: [who should avoid it or ask first]
+Price: [your price]
+Link: [product page on your site]
+
 
 ## FAQ
-Q: Do you offer delivery?
-A: Yes, we deliver within a 10-mile radius.
+Q: It's my first time, what option should I choose?
+A: First Time Facial. https://book.squareup.com/appointments/8762288d-df4b-4cda-9abf-73e9a5c4cff8/location/LKFX85M586XG1/services/HELXTCIP3YBJJ6JMAS4LSOGG
 
 Q: What are your return policies?
 A: You can return unused items within 30 days of purchase with a receipt.
+
+## Health questions
+For allergies, pregnancy, breastfeeding, medical conditions or skin reactions, don't give advice. Ask the customer to contact us or their doctor.
