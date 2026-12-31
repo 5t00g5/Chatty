@@ -96,7 +96,19 @@
     var box = document.getElementById("ai-chat-messages");
     var div = document.createElement("div");
     div.className = className;
-    div.textContent = text || "";
+    // Turn https addresses into clickable links
+    (text || "").split(/(https:\/\/[^\s<>()\[\]]*[^\s<>()\[\].,!?;:'"*])/).forEach(function (part, i) {
+      if (i % 2) {
+        var a = document.createElement("a");
+        a.href = part;
+        a.textContent = part;
+        a.style.color = "#5c4da7";
+        if (className.indexOf("user") > -1) a.style.color = "#fff";
+        div.appendChild(a);
+      } else {
+        div.appendChild(document.createTextNode(part));
+      }
+    });
     box.appendChild(div);
     box.scrollTop = box.scrollHeight;
     return div;
